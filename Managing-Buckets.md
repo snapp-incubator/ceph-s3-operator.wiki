@@ -46,6 +46,5 @@ oc delete s3bucket s3bucket-sample
 
 As mentioned earlier, it will be deleted on the S3 Object Storage if `s3DeletionPolicy` is set to `delete` and kept there if it is set to `retain`.
 
-:::caution warning
+> Caution:
 A bucket cannot be deleted unless it is empty. If you attempt to delete a non-empty S3 bucket instance with the `s3DeletionPolicy` set to `delete`, the deletion operation will fail, and an error will be recorded in the reason section of the instance's status.
-:::
