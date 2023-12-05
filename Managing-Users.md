@@ -36,9 +36,9 @@ There are 3 fields available in the quota:
 - `maxSize`: The maximum storage size for the user.
 - `maxBuckets` The maximum number of buckets the user can create.
 
-:::caution warning
-Omitting the whole quota field will set the default values. Missing each field will set 0 as its default value.
-:::
+
+> Caution: Omitting the whole quota field will set the default values. Missing each field will set 0 as its default value.
+
 
 #### Secrets
 
@@ -63,10 +63,8 @@ To remove a user, first [remove all its buckets objects](#removing-a-bucket) in 
 oc delete s3userclaim s3userclaim-sample
 ```
 
-:::caution warning
+> Caution:
 If you have buckets with `deletionPolicy=retain`, though the buckets are kept on the S3 Object Storage after removing the `s3Bucket` objects, they are removed after deleting the `s3UserClaim`. Hence, check the existing buckets via `aws-cli` before deleting the `s3UserClaim`.
-:::
 
-:::info info
+> Note:
 After removing a user, its subusers are deleted automatically.
-:::
