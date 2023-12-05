@@ -1,8 +1,7 @@
 The quota for the s3-related resources is managed like the built-in quotas of the Kubernetes
-resources. You can limit the maximum size,
-maximum number of objects, and maximum number of buckets for a user using the `s3/size`, `s3/objects`, and `s3/buckets`
-resource names.
-
+resources, i.e. by
+the `ResourceQuota` and the `ClusterResourceQuota` resources. The operator currently supports 3 resource
+names: `s3/size`, `s3/objects`, and `s3/buckets` which define the maximum of the specified resources for a user.
 These fields are added to the quota of each team:
 
 ```yaml
