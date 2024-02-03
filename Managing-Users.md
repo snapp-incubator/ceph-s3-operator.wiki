@@ -2,7 +2,7 @@ Creating, modifying, and deleting the users are all done using the `S3UserClaim`
 
 ### Creating a new User
 
-> Note: The namespace in which you are intended to create related S3 instances, must be already added to your team. This is checked by the presence of the label: snappcloud.io/team=<YOUR_TEAM_NAME>.
+> Note: The operator assesses S3 quotas concerning the cluster's resource quota, a process that is facilitated by assigning the team label `snappcloud.io/team=<YOUR_TEAM_NAME>` to the namespace where you plan to deploy the operator objects. Therefore, it is necessary to add this label to the namespace if it is not already present.
 
 To create a user, apply a
 manifest like the following with your customizations. The quota is optional and, if not defined, will be set
